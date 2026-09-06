@@ -4,7 +4,7 @@
 
 🎯 Depuis **10 ans dans l’IT et l’industrie**, je construis mon parcours au croisement de la technologie et des réalités du terrain.
 
-J’aime comprendre les problèmes, simplifier ce qui peut l’être et construire des solutions utiles. Aujourd’hui, je développe **Humeet**, mon projet phare.
+J’aime comprendre les problèmes, simplifier ce qui peut l’être et construire des solutions utiles. Aujourd’hui, je développe pour **Humeet**.
 
 ## 💼 Mon parcours
 
