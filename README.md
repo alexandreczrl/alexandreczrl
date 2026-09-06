@@ -16,7 +16,7 @@ J’aime comprendre les problèmes, simplifier ce qui peut l’être et construi
 
 ### 🌐 Humeet
 
-Humeet est le projet que je développe et que je souhaite mettre à l’honneur ici.
+Humeet est le projet auxquel je participe au développement et que je souhaite mettre à l’honneur ici.
 
 Il reflète mon envie de construire un produit utile, avec une attention portée à la simplicité et à l’expérience utilisateur.
 
