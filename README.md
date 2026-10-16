@@ -31,9 +31,11 @@ L’objectif : créer une expérience de recrutement **plus simple, plus transpa
 
 ### ⚡ TalentFlow — Recruitment & Advisory
 
-**TalentFlow est un cabinet de recrutement et de conseil nouvelle génération.**
+**TalentFlow est un cabinet de recrutement 100% automatisé et de conseil nouvelle génération.**
 
-Nous combinons expertise humaine, outils technologiques et automatisation pour proposer un recrutement plus rapide, plus précis et plus qualitatif.
+Nous combinons expertise humaine,IA,  outils technologiques et automatisation pour proposer un recrutement plus rapide, plus précis et plus qualitatif.
+
+Je construit tous les outils, les process et la base applicative de TalentFlow. En collaboration avec LKI Solutions. 
 
 Nos principaux domaines d’intervention :
 
