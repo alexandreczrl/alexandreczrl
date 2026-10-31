@@ -47,13 +47,6 @@ Nos principaux domaines d’intervention :
 - Automobile
 - Naval & Industrie
 
-**Fonctions tertiaires**
-- Sales
-- Finance
-- Audit
-- Comptabilité
-- Ressources humaines
-- Juridique
 
 TalentFlow est pensé comme le prolongement opérationnel de notre vision du recrutement : **moins de volume, davantage de conseil, de technologie et de qualité.**
 
