@@ -137,7 +137,7 @@ Une V1 utilisée vaut mieux qu'une V10 théorique.
 
 💻 **GitHub** — [@alexandreczrl](https://github.com/alexandreczrl)
 
-💬 **X** — [@alex_czrl](https://x.com/alex_czrl)
+💬 **X** — [@alex_czrl](https://x.com/alxdanslebueno)
 
 📸 **Instagram** — [@alexandreczrl](https://www.instagram.com/alexandreczrl)
 
