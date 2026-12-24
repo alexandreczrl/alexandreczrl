@@ -1,150 +1,39 @@
-# 👋 Bonjour, moi c’est Alexandre
+# Alexandre Chelihi-Cazorla
 
-**Entrepreneur • Product Builder • IA • Recruitment Tech • SaaS**
+**CTO · Chef de projet · Développeur logiciel · IA & Data**
 
-Je construis des produits et des entreprises à l’intersection de la **technologie, de l’intelligence artificielle et du recrutement**.
+Je suis diplômé et expert en **intelligence artificielle, développement logiciel et data**. Je m’appuie sur plus de dix ans d’expérience dans l’IT et le recrutement pour piloter le développement de **Humeet** et de **Swift AO**.
 
-Après plus de 10 ans dans l’IT, le recrutement et le développement d’activités, je concentre aujourd’hui mon énergie sur trois projets complémentaires : **Humeet, TalentFlow et Cockpit OS**.
+Je définis les priorités avec les équipes métier, je choisis l’architecture logicielle et je participe directement au développement, du premier prototype à la mise en production.
 
-Mon approche reste simple : partir d’un problème concret, supprimer la complexité inutile et construire des solutions réellement utilisables.
+## Ce que je développe
 
----
+### [Humeet](https://humeetapp.com/) · Recrutement
 
-## 🚀 Ce que je construis
+J’ai cofondé Humeet pour permettre aux candidats de se faire repérer sans multiplier les candidatures. Les recruteurs découvrent des profils anonymes et chaque candidat choisit quand révéler son identité.
 
-### 🟣 Humeet — HR Tech / SaaS
+Je travaille sur la recherche de profils assistée par IA. L’enjeu est de tenir compte autant des attentes du candidat que des compétences recherchées par l’entreprise.
 
-**Humeet réinvente la rencontre entre candidats et entreprises.**
+### Swift AO · Appels d’offres publics et privés
 
-Plutôt que de demander aux candidats de chercher et de postuler en permanence, Humeet inverse la logique du recrutement :
+Avec mon équipe, je développe Swift AO pour aider Humeet et Novaire à décider à quels appels d’offres répondre. Les deux entreprises mutualisent leur veille et chacune suit ses propres dossiers et échéances.
 
-- les candidats définissent leurs attentes ;
-- les entreprises recherchent directement les profils pertinents ;
-- un échange ne démarre que lorsqu’il existe un intérêt mutuel ;
-- les candidats peuvent rester à l’écoute du marché de manière discrète.
+Nous avons conçu un **score de pertinence** qui détaille, pour chaque avis, le poids de cinq critères – métier, mots-clés, zone géographique, budget et délai. Les équipes voient ainsi pourquoi un marché remonte dans leur sélection.
 
-L’objectif : créer une expérience de recrutement **plus simple, plus transparente et davantage centrée sur le candidat**.
+## Mon rôle chez Novaire Technologies
 
-🌐 [humeetapp.com](https://www.humeetapp.com)
+Je contribue au développement du **FabLab de Novaire Technologies** et aux autres projets du groupe. Au FabLab, je travaille avec les équipes sur les tâches qui leur prennent le plus de temps. On construit un prototype, puis on le teste avec les personnes qui l’utiliseront au quotidien.
 
----
+### Les trois pôles de Novaire
 
-### ⚡ TalentFlow — Recruitment & Advisory
+- **Novaire Labs** mène des travaux de recherche appliquée en IA, teste des prototypes et crée des logiciels SaaS.
+- **Novaire Systems** développe des logiciels sur mesure, les intègre aux outils existants et assure leur déploiement.
+- **Novaire Consulting** conseille les entreprises en organisation et en stratégie IA, recrute avec **TalentFlow** et propose l’externalisation de fonctions RH et métiers.
 
-**TalentFlow est un cabinet de recrutement 100% automatisé et de conseil nouvelle génération.**
+## Outils et technologies
 
-Nous combinons expertise humaine,IA,  outils technologiques et automatisation pour proposer un recrutement plus rapide, plus précis et plus qualitatif.
-
-Je construit tous les outils, les process et la base applicative de TalentFlow. En collaboration avec LKI Solutions. 
-
-Nos principaux domaines d’intervention :
-
-**Tech & Industrie**
-- IT
-- Software
-- Data
-- Infrastructure & Cloud
-- Automobile
-- Naval & Industrie
-
-
-TalentFlow est pensé comme le prolongement opérationnel de notre vision du recrutement : **moins de volume, davantage de conseil, de technologie et de qualité.**
+`Python` · `Django` · `PostgreSQL` · `JavaScript` · `React` · `Astro` · `API` · `LLM` · `Agents IA` · `MCP`
 
 ---
 
-### 🧠 Cockpit OS — AI Operations
-
-**Cockpit OS est notre centre de contrôle pour agents IA.**
-
-L’objectif : construire une interface unique permettant à une équipe de piloter plusieurs agents, modèles et outils d’intelligence artificielle depuis un seul environnement.
-
-Cockpit OS doit permettre notamment de :
-
-- gérer des agents IA spécialisés ;
-- connecter plusieurs modèles : OpenAI, Claude, Grok, DeepSeek, etc. ;
-- attribuer des agents aux différents membres d'une équipe ;
-- suivre les tâches et automatisations ;
-- orchestrer les interactions entre agents ;
-- suivre l’utilisation des modèles et les coûts ;
-- optimiser la consommation de tokens ;
-- centraliser la mémoire et les connaissances utiles ;
-- créer une véritable équipe hybride **Humains + IA**.
-
-L’idée est simple :
-
-> **Ne plus utiliser plusieurs IA séparément, mais les faire travailler comme une seule organisation.**
-
----
-
-## 🧩 Mon terrain de jeu
-
-Je travaille principalement autour de :
-
-`AI Agents` • `LLM` • `SaaS` • `HR Tech` • `Recruitment Tech` • `Automation` • `Product` • `Data` • `Cloud`
-
-Et côté développement :
-
-`JavaScript` • `Python` • `React` • `Astro` • `APIs` • `MCP`
-
-Je m'intéresse particulièrement aux architectures permettant de connecter des **LLM, agents autonomes, outils métiers et interfaces humaines**.
-
----
-
-## 🧭 Ma façon de construire
-
-🎯 **Problem first**  
-Partir du problème réel avant de penser à la technologie.
-
-⚡ **Ship fast**  
-Construire rapidement, tester, mesurer puis améliorer.
-
-🧩 **Keep it simple**  
-La meilleure architecture n'est pas forcément la plus complexe.
-
-🤖 **AI native**  
-Utiliser l'IA comme une couche opérationnelle du produit et de l'entreprise, pas simplement comme un chatbot.
-
-👥 **Human + AI**  
-Je crois davantage aux organisations augmentées par l'IA qu'au remplacement systématique de l'humain.
-
-📈 **Build → Learn → Iterate**  
-Une V1 utilisée vaut mieux qu'une V10 théorique.
-
----
-
-## 🏗️ Écosystème
-
-```text
-                     Alexandre
-                         │
-          ┌──────────────┼──────────────┐
-          │              │              │
-       Humeet        TalentFlow     Cockpit OS
-          │              │              │
-      HR Tech         Recruiting      AI Agents
-        SaaS           & Advisory     Orchestration
-          │              │              │
-          └──────────────┼──────────────┘
-                         │
-                 Human + AI Company
-```
-
----
-
-## 🤝 Me retrouver
-
-🌐 **Humeet** — [humeetapp.com](https://www.humeetapp.com)
-
-💻 **GitHub** — [@alexandreczrl](https://github.com/alexandreczrl)
-
-💬 **X** — [@alex_czrl](https://x.com/alxdanslebueno)
-
-📸 **Instagram** — [@alexandreczrl](https://www.instagram.com/alexandreczrl)
-
----
-
-### Currently building
-
-`Humeet` × `TalentFlow` × `Cockpit OS`
-
-**Building products, companies and AI systems that make work simpler.**
+[Humeet](https://humeetapp.com/) · [GitHub](https://github.com/alexandreczrl) · [X](https://x.com/alxdanslebueno) · [Instagram](https://www.instagram.com/alexandreczrl)
