@@ -8,7 +8,7 @@ Je définis les priorités avec les équipes métier, je choisis l’architectur
 
 ## Ce que je développe
 
-### [Humeet](https://humeetapp.com/) · Recrutement
+### [Humeet](https://humeetapp.com/)
 
 Je suis **co-CEO et CTO de Humeet**. Notre plateforme permet aux candidats de se faire repérer sans multiplier les candidatures. Les recruteurs découvrent des profils anonymes et chaque candidat choisit quand révéler son identité.
 
@@ -19,6 +19,12 @@ Je travaille sur la recherche de profils assistée par IA. L’enjeu est de teni
 Avec notre équipe, je développe Swift AO pour aider Humeet et Novaire à décider à quels appels d’offres répondre. Les deux entreprises mutualisent leur veille et chacune suit ses propres dossiers et échéances.
 
 Nous avons conçu un **score de pertinence** qui détaille, pour chaque avis, le poids de cinq critères – métier, mots-clés, zone géographique, budget et délai. Les équipes voient ainsi pourquoi un marché remonte dans leur sélection.
+
+### Copilot OS · Pilotage des agents IA
+
+Nous développons Copilot OS pour permettre aux équipes de coordonner plusieurs agents IA depuis une seule interface, de leur confier des tâches et d’en suivre l’exécution.
+
+Avec notre équipe, je conçois et déploie des **agents IA en local et dans le cloud**. Je suis responsable de **leur déploiement et de leur conformité** dans ces deux environnements.
 
 ## Mon rôle chez Novaire Technologies
 
