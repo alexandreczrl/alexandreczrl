@@ -28,15 +28,15 @@ Avec notre équipe, je conçois et déploie des **agents IA en local et dans le 
 
 ## Mon rôle chez Novaire Technologies
 
-Je contribue au développement du **FabLab de Novaire Technologies** et aux autres projets du groupe. Au FabLab, notre équipe identifie les tâches les plus chronophages avec les utilisateurs, puis conçoit et teste des prototypes avec eux.
+Je pilote le développement du **FabLab de Novaire Technologies** ainsi que d’autres projets du groupe. Au FabLab, notre équipe identifie avec les utilisateurs les tâches qui leur prennent le plus de temps, puis conçoit et teste des prototypes avec eux.
 
-Je pilote en interne chez Novaire le développement de **Swift AO** et de **Copilot OS**. Pour ces deux projets, notre équipe de **Novaire Labs** conçoit et développe les applications, puis **Novaire Systems** prend le relais pour les déployer.
+Je dirige notamment le développement de **Swift AO** et de **Copilot OS** en interne chez Novaire. Pour ces deux projets, notre équipe de **Novaire Labs** conçoit et développe les applications, puis **Novaire Systems** prend le relais pour les déployer.
 
 ### Les trois pôles de Novaire
 
-- **Novaire Labs** mène des travaux de recherche appliquée en IA, teste des prototypes et crée des logiciels SaaS.
+- **Novaire Labs** mène des travaux de recherche appliquée en IA et en robotique, teste des prototypes et crée des logiciels métiers.
 - **Novaire Systems** développe des logiciels sur mesure, les intègre aux outils existants et assure leur déploiement.
-- **Novaire Consulting** conseille les entreprises en organisation et en stratégie IA, recrute avec **TalentFlow** et propose l’externalisation de fonctions RH et métiers.
+- **Novaire Consulting** conseille les entreprises en organisation et en stratégie IA, recrute avec **TalentFlow** et **Humeet** et propose l’externalisation de missions fonctionnelles, d’activités RH et de processus métier.
 
 ## Outils et technologies
 
