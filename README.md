@@ -26,6 +26,8 @@ Nous développons Copilot OS pour permettre aux équipes de coordonner plusieurs
 
 Avec notre équipe, je conçois et déploie des **agents IA en local et dans le cloud**. Je suis responsable de **leur déploiement et de leur conformité** dans ces deux environnements.
 
+J’installe et configure des **systèmes RAG** pour que les agents puissent rechercher les passages pertinents dans les documents internes et s’en servir pour répondre. Je configure aussi les **harness** qui encadrent leur exécution, notamment les outils qu’ils peuvent appeler, leurs droits d’accès et les étapes à faire valider par une personne.
+
 ## Mon rôle chez Novaire Technologies
 
 Je pilote le développement du **FabLab de Novaire Technologies** ainsi que d’autres projets du groupe. Au FabLab, notre équipe identifie avec les utilisateurs les tâches qui leur prennent le plus de temps, puis conçoit et teste des prototypes avec eux.
@@ -40,7 +42,17 @@ Je dirige notamment le développement de **Swift AO** et de **Copilot OS** en in
 
 ## Outils et technologies
 
-`Python` · `Django` · `PostgreSQL` · `JavaScript` · `React` · `Astro` · `API` · `LLM` · `Agents IA` · `MCP`
+Je suis **ambassadeur Mistral AI**.
+
+| Domaine | Technologies et outils |
+| --- | --- |
+| Développement et données | `Python` · `Django` · `PostgreSQL` · `JavaScript` · `React` · `Astro` · `API` |
+| Développement assisté par IA | `Mistral Vibe` · `Grok Build` · `OpenCode` · `Cursor` |
+| Agents IA et orchestration | `Hermes Agent` · `Grok Bot` · `MCP` · `RAG` · `Agent harnesses` |
+| Modèles et plateformes IA | `LLM` · `Mistral AI` · `DeepSeek` · `Jev (TypeSafe AI)` · `Hugging Face` |
+| Assistants et création visuelle | `ChatGPT` · `Claude` · `Ideogram` |
+| Gestion de code et déploiement | `GitHub` · `GitHub Desktop` · `Plesk` |
+| Gestion de projet et collaboration | `Trello` · `Slack` |
 
 ---
 
