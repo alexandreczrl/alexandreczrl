@@ -2,7 +2,7 @@
 
 **CTO · Chef de projet · Développeur logiciel · IA & Data**
 
-Je suis diplômé et expert en **intelligence artificielle, développement logiciel et data**. Je m’appuie sur plus de dix ans d’expérience dans l’IT et le recrutement pour piloter le développement de **Humeet** et de **Swift AO**.
+Je suis diplômé et expert en **intelligence artificielle, développement logiciel et data**. Je m’appuie sur plus de dix ans d’expérience dans l’IT et le business management pour piloter le développement de **Humeet**, **Swift AO** et **Copilot OS**.
 
 Je définis les priorités avec les équipes métier, je choisis l’architecture logicielle et je participe directement au développement, du premier prototype à la mise en production.
 
@@ -10,19 +10,21 @@ Je définis les priorités avec les équipes métier, je choisis l’architectur
 
 ### [Humeet](https://humeetapp.com/) · Recrutement
 
-J’ai cofondé Humeet pour permettre aux candidats de se faire repérer sans multiplier les candidatures. Les recruteurs découvrent des profils anonymes et chaque candidat choisit quand révéler son identité.
+Je suis **co-CEO et CTO de Humeet**. Notre plateforme permet aux candidats de se faire repérer sans multiplier les candidatures. Les recruteurs découvrent des profils anonymes et chaque candidat choisit quand révéler son identité.
 
 Je travaille sur la recherche de profils assistée par IA. L’enjeu est de tenir compte autant des attentes du candidat que des compétences recherchées par l’entreprise.
 
 ### Swift AO · Appels d’offres publics et privés
 
-Avec mon équipe, je développe Swift AO pour aider Humeet et Novaire à décider à quels appels d’offres répondre. Les deux entreprises mutualisent leur veille et chacune suit ses propres dossiers et échéances.
+Avec notre équipe, je développe Swift AO pour aider Humeet et Novaire à décider à quels appels d’offres répondre. Les deux entreprises mutualisent leur veille et chacune suit ses propres dossiers et échéances.
 
 Nous avons conçu un **score de pertinence** qui détaille, pour chaque avis, le poids de cinq critères – métier, mots-clés, zone géographique, budget et délai. Les équipes voient ainsi pourquoi un marché remonte dans leur sélection.
 
 ## Mon rôle chez Novaire Technologies
 
-Je contribue au développement du **FabLab de Novaire Technologies** et aux autres projets du groupe. Au FabLab, je travaille avec les équipes sur les tâches qui leur prennent le plus de temps. On construit un prototype, puis on le teste avec les personnes qui l’utiliseront au quotidien.
+Je contribue au développement du **FabLab de Novaire Technologies** et aux autres projets du groupe. Au FabLab, notre équipe identifie les tâches les plus chronophages avec les utilisateurs, puis conçoit et teste des prototypes avec eux.
+
+Je pilote en interne chez Novaire le développement de **Swift AO** et de **Copilot OS**. Pour ces deux projets, notre équipe de **Novaire Labs** conçoit et développe les applications, puis **Novaire Systems** prend le relais pour les déployer.
 
 ### Les trois pôles de Novaire
 
